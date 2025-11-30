@@ -1,0 +1,19 @@
+T6CA4 000:000.619   SEGGER J-Link V8.44a Log File
+T6CA4 000:000.907   DLL Compiled: Jun 18 2025 16:28:32
+T6CA4 000:000.920   Logging started @ 2025-11-30 07:49
+T6CA4 000:000.931   Process: C:\Users\Dung\.eclipse\com.renesas.platform_170476184\DebugComp\RA\e2-server-gdb.exe
+T6CA4 000:000.951 - 0.941ms 
+T6CA4 000:000.984 JLINK_GetDLLVersion()
+T6CA4 000:000.997 - 0.013ms returns 84401
+T6CA4 000:003.721 JLINK_OpenEx(...)
+T6CA4 000:006.358   Looking for J-Link GUI Server exe at: C:\Users\Dung\.eclipse\com.renesas.platform_170476184\DebugComp\RA\ARM\Segger_v8.44.1\JLinkGUIServer.exe
+T6CA4 000:006.535   Looking for J-Link GUI Server exe at: \JLinkGUIServer.exe
+T6CA4 000:312.488   Failed to connect to J-Link GUI Server.
+T6CA4 000:312.568   
+  ***** Error: 
+T6CA4 000:312.586   Cannot connect to J-Link.
+T6CA4 000:312.871 - 309.148ms returns "Cannot connect to J-Link."
+T6CA4 009:400.590 JLINK_Close()
+T6CA4 009:403.842 - 3.250ms
+T6CA4 009:403.898   
+T6CA4 009:403.909   Closed

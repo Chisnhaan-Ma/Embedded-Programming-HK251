@@ -1,0 +1,19 @@
+T61A0 000:001.009   SEGGER J-Link V8.44a Log File
+T61A0 000:001.291   DLL Compiled: Jun 18 2025 16:28:32
+T61A0 000:001.303   Logging started @ 2025-11-30 09:40
+T61A0 000:001.314   Process: C:\Users\Dung\.eclipse\com.renesas.platform_170476184\DebugComp\RA\e2-server-gdb.exe
+T61A0 000:001.334 - 1.324ms 
+T61A0 000:001.362 JLINK_GetDLLVersion()
+T61A0 000:001.376 - 0.013ms returns 84401
+T61A0 000:048.165 JLINK_OpenEx(...)
+T61A0 000:055.404   Looking for J-Link GUI Server exe at: C:\Users\Dung\.eclipse\com.renesas.platform_170476184\DebugComp\RA\ARM\Segger_v8.44.1\JLinkGUIServer.exe
+T61A0 000:055.952   Looking for J-Link GUI Server exe at: \JLinkGUIServer.exe
+T61A0 000:360.684   Failed to connect to J-Link GUI Server.
+T61A0 000:360.784   
+  ***** Error: 
+T61A0 000:360.810   Cannot connect to J-Link.
+T61A0 000:361.080 - 312.920ms returns "Cannot connect to J-Link."
+T61A0 005:456.124 JLINK_Close()
+T61A0 005:458.813 - 2.688ms
+T61A0 005:459.860   
+T61A0 005:459.909   Closed
